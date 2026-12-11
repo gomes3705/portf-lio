@@ -1,0 +1,3 @@
+Coloque aqui prints dos projetos (jpg, formato paisagem) com estes nomes:
+espeto.jpg, sabor.jpg, guedez.jpg, forró.jpg
+Eles aparecem automaticamente dentro dos mockups. Sem o arquivo, o mockup tipográfico continua aparecendo.

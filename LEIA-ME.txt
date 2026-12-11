@@ -1,0 +1,9 @@
+Portfólio - Gabriel Gomes
+
+Publicar na Vercel: vercel.com > Add New > Project, arraste a pasta "portfolio". Depois, em Settings > Domains, ajuste o nome (ex.: gabrielgomes.vercel.app).
+
+Configurar contatos: abra index.html, procure "CONFIGURAÇÃO CENTRAL" e preencha whatsapp (só dígitos com DDI+DDD), linkedin e cv.
+Sem WhatsApp, os botões de orçamento abrem o e-mail com a mensagem pronta.
+
+Idioma por link: ?lang=pt, ?lang=en ou ?lang=es
+Fotos dos projetos: assets/p/ (veja o LEIA-ME dentro).
